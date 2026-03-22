@@ -128,7 +128,7 @@ ecommerce-ml-system/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/Metanat-Saadat-Rouhi/ecommerce-ml-system>
 cd ecommerce-ml-system
 ```
 
@@ -363,4 +363,4 @@ Bridging the gap between **machine learning and production systems**.
 
 ## 👤 Author
 
-Metanat Saadat
+Metanat Saadat Rouhi
