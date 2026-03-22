@@ -1,0 +1,11 @@
+{
+  "age": 29,
+  "avg_order_value": 140.0,
+  "orders_last_90d": 5,
+  "days_since_last_purchase": 12,
+  "preferred_category": "electronics",
+  "device_type": "mobile",
+  "country": "DE",
+  "price_sensitivity": "medium",
+  "favorite_tag": "gaming"
+}

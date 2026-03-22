@@ -1,0 +1,19 @@
+product_id,product_name,category,price,price_band,interest_tag
+P100,Wireless Headphones,electronics,149.0,mid,audio
+P101,Gaming Mouse,electronics,59.0,entry,gaming
+P102,Mechanical Keyboard,electronics,129.0,mid,gaming
+P103,Smart Watch,electronics,199.0,premium,wearables
+P104,Yoga Mat,sports,35.0,entry,fitness
+P105,Running Shoes,sports,120.0,mid,fitness
+P106,Office Chair,home,230.0,premium,furniture
+P107,Desk Lamp,home,45.0,entry,lighting
+P108,Coffee Machine,home,175.0,premium,kitchen
+P109,Blender,home,80.0,mid,kitchen
+P110,Skin Care Set,beauty,68.0,mid,personal_care
+P111,Hair Dryer,beauty,89.0,mid,personal_care
+P112,Winter Jacket,fashion,160.0,premium,apparel
+P113,Sneakers,fashion,95.0,mid,apparel
+P114,Backpack,fashion,70.0,mid,accessories
+P115,Cookbook,books,28.0,entry,reading
+P116,Sci-Fi Novel,books,18.0,entry,reading
+P117,Tablet,electronics,320.0,premium,mobile
